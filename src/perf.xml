@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  VIper FPS Framework: quality tiers as timecycle modifiers (the game's own format).
+  Only tag names verified for GTA VI are used (see the VIper modding skill's timecycle reference):
+  unknown tags are silently ignored by the game.
+
+  Copy this file to mods\viper_fps\perf.xml in the game folder to edit it; the mod reads that copy
+  first (Reload tiers in the menu picks up changes while the game runs).
+-->
+<timecycle_modifier_data version="1.000000">
+
+  <!-- HIGH: film effects that only cost time and clarity. -->
+  <modifier name="viper_fps_high" description="" groupApplyTag="final" localApplyIndex="0" userFlags="0">
+    <postfx_noise>0.000000 0.000000</postfx_noise>
+    <chrom_aberration_coeff>0.000000 0.000000</chrom_aberration_coeff>
+    <chrom_aberration_coeff2>0.000000 0.000000</chrom_aberration_coeff2>
+    <lens_dist_coeff>0.000000 0.000000</lens_dist_coeff>
+    <lens_dist_cube_coeff>0.000000 0.000000</lens_dist_cube_coeff>
+  </modifier>
+
+  <!-- MEDIUM: + no motion blur, lens flares or depth of field. -->
+  <modifier name="viper_fps_medium" description="" groupApplyTag="final" localApplyIndex="0" userFlags="0">
+    <postfx_noise>0.000000 0.000000</postfx_noise>
+    <chrom_aberration_coeff>0.000000 0.000000</chrom_aberration_coeff>
+    <chrom_aberration_coeff2>0.000000 0.000000</chrom_aberration_coeff2>
+    <lens_dist_coeff>0.000000 0.000000</lens_dist_coeff>
+    <lens_dist_cube_coeff>0.000000 0.000000</lens_dist_cube_coeff>
+    <postfx_motionblurlength>0.000000 0.000000</postfx_motionblurlength>
+    <postfx_motionblur_strength_scale>0.000000 0.000000</postfx_motionblur_strength_scale>
+    <postfx_lens_flares_intensity>0.000000 0.000000</postfx_lens_flares_intensity>
+    <postfx_dof_override_fnumber_blend>1.000000 0.000000</postfx_dof_override_fnumber_blend>
+    <postfx_dof_fnumber>64.000000 0.000000</postfx_dof_fnumber>
+    <postfx_dof_max_plane_coc>0.000000 0.000000</postfx_dof_max_plane_coc>
+    <postfx_dof_max_plane_start_dist>0.000000 0.000000</postfx_dof_max_plane_start_dist>
+    <postfx_dof_max_plane_end_dist>10000.000000 0.000000</postfx_dof_max_plane_end_dist>
+    <postfx_ptfx_dof>0.000000 0.000000</postfx_ptfx_dof>
+  </modifier>
+
+  <!-- LOW: + no bloom or vignette. -->
+  <modifier name="viper_fps_low" description="" groupApplyTag="final" localApplyIndex="0" userFlags="0">
+    <postfx_noise>0.000000 0.000000</postfx_noise>
+    <chrom_aberration_coeff>0.000000 0.000000</chrom_aberration_coeff>
+    <chrom_aberration_coeff2>0.000000 0.000000</chrom_aberration_coeff2>
+    <lens_dist_coeff>0.000000 0.000000</lens_dist_coeff>
+    <lens_dist_cube_coeff>0.000000 0.000000</lens_dist_cube_coeff>
+    <postfx_motionblurlength>0.000000 0.000000</postfx_motionblurlength>
+    <postfx_motionblur_strength_scale>0.000000 0.000000</postfx_motionblur_strength_scale>
+    <postfx_lens_flares_intensity>0.000000 0.000000</postfx_lens_flares_intensity>
+    <postfx_dof_override_fnumber_blend>1.000000 0.000000</postfx_dof_override_fnumber_blend>
+    <postfx_dof_fnumber>64.000000 0.000000</postfx_dof_fnumber>
+    <postfx_dof_max_plane_coc>0.000000 0.000000</postfx_dof_max_plane_coc>
+    <postfx_dof_max_plane_start_dist>0.000000 0.000000</postfx_dof_max_plane_start_dist>
+    <postfx_dof_max_plane_end_dist>10000.000000 0.000000</postfx_dof_max_plane_end_dist>
+    <postfx_ptfx_dof>0.000000 0.000000</postfx_ptfx_dof>
+    <postfx_intensity_bloom>0.000000 0.000000</postfx_intensity_bloom>
+    <postfx_vignette_intensity>0.000000 0.000000</postfx_vignette_intensity>
+    <postfx_vignette_bloom_intensity>0.000000 0.000000</postfx_vignette_bloom_intensity>
+  </modifier>
+
+  <!-- POTATO: + no local exposure pass. -->
+  <modifier name="viper_fps_potato" description="" groupApplyTag="final" localApplyIndex="0" userFlags="0">
+    <postfx_noise>0.000000 0.000000</postfx_noise>
+    <chrom_aberration_coeff>0.000000 0.000000</chrom_aberration_coeff>
+    <chrom_aberration_coeff2>0.000000 0.000000</chrom_aberration_coeff2>
+    <lens_dist_coeff>0.000000 0.000000</lens_dist_coeff>
+    <lens_dist_cube_coeff>0.000000 0.000000</lens_dist_cube_coeff>
+    <postfx_motionblurlength>0.000000 0.000000</postfx_motionblurlength>
+    <postfx_motionblur_strength_scale>0.000000 0.000000</postfx_motionblur_strength_scale>
+    <postfx_lens_flares_intensity>0.000000 0.000000</postfx_lens_flares_intensity>
+    <postfx_dof_override_fnumber_blend>1.000000 0.000000</postfx_dof_override_fnumber_blend>
+    <postfx_dof_fnumber>64.000000 0.000000</postfx_dof_fnumber>
+    <postfx_dof_max_plane_coc>0.000000 0.000000</postfx_dof_max_plane_coc>
+    <postfx_dof_max_plane_start_dist>0.000000 0.000000</postfx_dof_max_plane_start_dist>
+    <postfx_dof_max_plane_end_dist>10000.000000 0.000000</postfx_dof_max_plane_end_dist>
+    <postfx_ptfx_dof>0.000000 0.000000</postfx_ptfx_dof>
+    <postfx_intensity_bloom>0.000000 0.000000</postfx_intensity_bloom>
+    <postfx_vignette_intensity>0.000000 0.000000</postfx_vignette_intensity>
+    <postfx_vignette_bloom_intensity>0.000000 0.000000</postfx_vignette_bloom_intensity>
+    <postfx_local_exposure_enabled>0.000000 0.000000</postfx_local_exposure_enabled>
+  </modifier>
+
+</timecycle_modifier_data>

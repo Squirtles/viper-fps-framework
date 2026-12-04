@@ -1,0 +1,28 @@
+[package]
+name = "viper_fps"
+description = "VIper FPS Framework: frame-time telemetry overlay, adaptive quality governor, perf presets, benchmarks, hitch logging and ambient culling."
+version = "1.0.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+# A mod is its own workspace: it is always built for x86_64-pc-windows-msvc (see .cargo/config.toml).
+[workspace]
+
+[lib]
+name = "viper_fps"
+crate-type = ["cdylib"]
+
+[dependencies]
+viper = { path = "../../crates/viper" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+debug = false
+strip = true

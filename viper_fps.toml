@@ -1,0 +1,45 @@
+# VIper FPS Framework settings. Put this file next to the DLL as mods\viper_fps.toml.
+# Values saved from the in-game menu ("Save settings") go to mods\viper_fps\settings.toml and
+# win over this file; delete that file to fall back to these.
+
+[mod]
+overlay = true            # FPS overlay on screen
+graph = true              # frame-time graph under the numbers
+full_stats = true         # median, P99, jitter, stutter, hitches, entity pools
+auto = false              # auto-tune: step quality tiers to hold target_fps
+target_fps = 60
+tier = "ULTRA"            # ULTRA (game look) | HIGH | MEDIUM | LOW | POTATO
+auto_best = "ULTRA"       # prettiest tier auto-tune may pick
+auto_lightest = "POTATO"  # lightest tier auto-tune may pick
+traffic = "tier"          # "tier" or 0.0..1.0 to override the tier's traffic density
+parked = "tier"           # "tier" or 0.0..1.0 for parked cars
+no_rain = false
+clear_weather = false
+keep_postfx = false       # true: tiers never touch post-processing
+# cull = true             # force the ambient culler on/off (default: tiers LOW and POTATO)
+# cull_radius = 300
+spike_ms = 50             # frames slower than this are logged to mods\viper_fps\hitches.csv
+window = 900              # frames in the stats window
+overlay_x = 18            # UI pixels, 1920x1080 space
+overlay_y = 18
+overlay_scale = 2.0
+overlay_ms = 250          # overlay refresh period; 500-1000 = calmer numbers
+tips = true               # top insight as a line on the overlay
+
+# Stutter and flicker
+hitch_damper = true       # 3 hitches in 6 s: traffic to 55% for 25 s
+speed_guard = true        # traffic to 70% while driving over ~90 km/h
+smooth_fades = true       # post-FX fade on/off over 1.5 s (no popping)
+safe_cull = true          # culler removes only what the camera can't see
+adaptive_hitch = true     # a hitch must also be 2x the recent median frame
+
+[keys]
+menu = "Ctrl+Insert"
+fps_overlay = "Ctrl+Home"
+fps_auto = "Ctrl+End"
+fps_tier_next = "Ctrl+PageUp"
+fps_benchmark = "Ctrl+PageDown"
+fps_cull_now = "Ctrl+Delete"
+# fps_reset_stats = "none"
+# fps_restore = "none"
+# fps_insights_report = "none"
