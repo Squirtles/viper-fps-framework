@@ -55,10 +55,6 @@ You need Rust (rustup). The mod has to sit at `<viper repo>\mods\fps-framework`.
 Copy `viper_fps.dll`, `viper_fps.ui.html` and `viper_fps.toml` into the game's `mods` folder. You
 can also drop the DLL into `hotreload\` while the game runs.
 
-**Publish to GitHub:** run `publish.bat` after `build.bat`. It needs Git and the GitHub CLI
-(`winget install Git.Git GitHub.cli`). The first run asks you to sign in through your browser and
-creates a public repo. Every run pushes the source and attaches the DLL to a release.
-
 Host tests: `cargo test --target <your host triple>` (stats, governor, font and tier tables).
 
 ## Flicker sources the mod can't reach
